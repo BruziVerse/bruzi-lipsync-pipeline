@@ -1,0 +1,21 @@
+# your own media and Kaggle jobs: never commit a face or a voice
+job/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.pth
+*.pt
+*.ipynb
+words.json
+
+# keys
+.env
+*key*.txt
+*token*
+kaggle.json
+
+__pycache__/
+.venv/
